@@ -486,7 +486,7 @@ The list of capacities
 
 ### Projects(organization)
 
-Get the list of projects list of an organization.
+Get the list of projects of an organization.
 
 | Name | Description |
 | ---- | ----------- |
