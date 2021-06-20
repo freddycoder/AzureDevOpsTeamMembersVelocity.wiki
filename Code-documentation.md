@@ -3,54 +3,427 @@
 <table>
 <tbody>
 <tr>
+<td><a href="#identityhostingstartup">IdentityHostingStartup</a></td>
+<td><a href="#accessdeniedmodel">AccessDeniedModel</a></td>
+</tr>
+<tr>
+<td><a href="#forgotpasswordconfirmation">ForgotPasswordConfirmation</a></td>
+<td><a href="#lockoutmodel">LockoutModel</a></td>
+</tr>
+<tr>
+<td><a href="#logoutmodel">LogoutModel</a></td>
+<td><a href="#inputmodel">InputModel</a></td>
+</tr>
+<tr>
+<td><a href="#disable2famodel">Disable2faModel</a></td>
+<td><a href="#emailmodel">EmailModel</a></td>
+</tr>
+<tr>
+<td><a href="#inputmodel">InputModel</a></td>
+<td><a href="#externalloginsmodel">ExternalLoginsModel</a></td>
+</tr>
+<tr>
+<td><a href="#generaterecoverycodesmodel">GenerateRecoveryCodesModel</a></td>
+<td><a href="#indexmodel">IndexModel</a></td>
+</tr>
+<tr>
+<td><a href="#inputmodel">InputModel</a></td>
+<td><a href="#personaldatamodel">PersonalDataModel</a></td>
+</tr>
+<tr>
+<td><a href="#registerconfirmationmodel">RegisterConfirmationModel</a></td>
+<td><a href="#registermodel">RegisterModel</a></td>
+</tr>
+<tr>
+<td><a href="#inputmodel">InputModel</a></td>
+<td><a href="#resetpasswordconfirmationmodel">ResetPasswordConfirmationModel</a></td>
+</tr>
+<tr>
+<td><a href="#allowanonymousauthorizationhandler">AllowAnonymousAuthorizationHandler</a></td>
+<td><a href="#allowanonymousstateprovider">AllowAnonymousStateProvider</a></td>
+</tr>
+<tr>
+<td><a href="#azureadcontroller">AzureADController</a></td>
+<td><a href="#identitycontext">IdentityContext</a></td>
+</tr>
+<tr>
+<td><a href="#addauthentificationextension">AddAuthentificationExtension</a></td>
 <td><a href="#dictionaireextension">DictionaireExtension</a></td>
+</tr>
+<tr>
 <td><a href="#jsonextension">JsonExtension</a></td>
-</tr>
-<tr>
 <td><a href="#listresponse\`1">ListResponse\`1</a></td>
+</tr>
+<tr>
 <td><a href="#capacity">Capacity</a></td>
-</tr>
-<tr>
 <td><a href="#hrefobject">HrefObject</a></td>
+</tr>
+<tr>
 <td><a href="#identityref">IdentityRef</a></td>
-</tr>
-<tr>
 <td><a href="#identityreference">IdentityReference</a></td>
+</tr>
+<tr>
 <td><a href="#membervelocity">MemberVelocity</a></td>
-</tr>
-<tr>
 <td><a href="#sprint">Sprint</a></td>
+</tr>
+<tr>
 <td><a href="#sprintattributes">SprintAttributes</a></td>
-</tr>
-<tr>
 <td><a href="#sprintlinks">SprintLinks</a></td>
+</tr>
+<tr>
 <td><a href="#workitem">WorkItem</a></td>
-</tr>
-<tr>
 <td><a href="#workitemlinks">WorkItemLinks</a></td>
+</tr>
+<tr>
 <td><a href="#workitems">WorkItems</a></td>
-</tr>
-<tr>
 <td><a href="#workitemupdate">WorkItemUpdate</a></td>
+</tr>
+<tr>
 <td><a href="#errormodel">ErrorModel</a></td>
-</tr>
-<tr>
 <td><a href="#program">Program</a></td>
+</tr>
+<tr>
 <td><a href="#devopsproxy">DevOpsProxy</a></td>
+<td><a href="#idevopsproxy">IDevOpsProxy</a></td>
 </tr>
 <tr>
+<td><a href="#authurlpagesprovider">AuthUrlPagesProvider</a></td>
 <td><a href="#devopsservice">DevOpsService</a></td>
+</tr>
+<tr>
 <td><a href="#velocityservice">VelocityService</a></td>
-</tr>
-<tr>
 <td><a href="#startup">Startup</a></td>
-<td><a href="#teammembersvelocitysettings">TeamMembersVelocitySettings</a></td>
 </tr>
 <tr>
+<td><a href="#teammembersvelocitysettings">TeamMembersVelocitySettings</a></td>
 <td><a href="#teamproject">TeamProject</a></td>
 </tr>
 </tbody>
 </table>
+
+
+## IdentityHostingStartup
+
+Hosting startup class to add Identity services in the app
+
+### Configure(builder)
+
+Method call at runtime to configure Identity
+
+| Name | Description |
+| ---- | ----------- |
+| builder | *Microsoft.AspNetCore.Hosting.IWebHostBuilder*<br> |
+
+
+## AccessDeniedModel
+
+Access denied page model.
+
+### OnGet
+
+Append when the access denied page is GET
+
+
+## ForgotPasswordConfirmation
+
+Forgat password confirmation page model
+
+### OnGet
+
+Append when the forgot password confirmation page is GET
+
+
+## LockoutModel
+
+Lockout page model
+
+### OnGet
+
+Append when Lokout page is GET
+
+
+## LogoutModel
+
+Logout page model
+
+### Constructor(signInManager, logger, authUrlPages)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| signInManager | *Microsoft.AspNetCore.Identity.SignInManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+| logger | *Microsoft.Extensions.Logging.ILogger{AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.LogoutModel}*<br> |
+| authUrlPages | *AzureDevOpsTeamMembersVelocity.Services.AuthUrlPagesProvider*<br> |
+
+### OnGet
+
+Append when logout page is GET
+
+### OnPost(returnUrl)
+
+Append on POST of Logout page. Logout the user. This method is used in the Identity and AzureAD authentication method.
+
+| Name | Description |
+| ---- | ----------- |
+| returnUrl | *System.String*<br>Url to redirect to after user is logout |
+
+#### Returns
+
+
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.DeletePersonalDataModel.Input
+
+Input model of the Delete Personal Data page
+
+
+## InputModel
+
+Input model of the Delete Personal Data page
+
+### Password
+
+The password of the user
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.DeletePersonalDataModel.RequirePassword
+
+Indicate if it required password
+
+
+## Disable2faModel
+
+Disable Two-Factor authentication page model
+
+
+## EmailModel
+
+Email page model
+
+### Constructor(Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser},Microsoft.AspNetCore.Identity.UI.Services.IEmailSender)
+
+Constructor with dependencies
+
+### Email
+
+Email
+
+
+## InputModel
+
+Input model of the email page
+
+### NewEmail
+
+New email field
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.EmailModel.IsEmailConfirmed
+
+Is email confirmed
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.EmailModel.StatusMessage
+
+Status message
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.EmailModel.Username
+
+Username
+
+
+## ExternalLoginsModel
+
+External login page model
+
+### Constructor(userManager, signInManager)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| userManager | *Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+| signInManager | *Microsoft.AspNetCore.Identity.SignInManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+
+
+## GenerateRecoveryCodesModel
+
+Generate recovery code page model
+
+
+## IndexModel
+
+Index model page
+
+### Constructor(userManager, signInManager)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| userManager | *Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+| signInManager | *Microsoft.AspNetCore.Identity.SignInManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+
+### Input
+
+Input model of the Index page
+
+
+## InputModel
+
+Input model of the Index page
+
+### PhoneNumber
+
+The phone number of the user
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.IndexModel.OnGetAsync
+
+Append when Index page is GET
+
+#### Returns
+
+
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.IndexModel.OnPostAsync
+
+Append on POST of the Index page.
+
+#### Returns
+
+
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.IndexModel.StatusMessage
+
+Status message to show the user
+
+### AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.Manage.IndexModel.Username
+
+The username
+
+
+## PersonalDataModel
+
+Personal data page model
+
+### Constructor(userManager)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| userManager | *Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+
+### OnGet
+
+Append personal data page is GET.
+
+#### Returns
+
+
+
+
+## RegisterConfirmationModel
+
+Register confirmation page model
+
+### Constructor(userManager)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| userManager | *Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+
+
+## RegisterModel
+
+Register page model
+
+### Constructor(userManager, signInManager, logger, emailSender)
+
+Constructor with dependencies
+
+| Name | Description |
+| ---- | ----------- |
+| userManager | *Microsoft.AspNetCore.Identity.UserManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+| signInManager | *Microsoft.AspNetCore.Identity.SignInManager{Microsoft.AspNetCore.Identity.IdentityUser}*<br> |
+| logger | *Microsoft.Extensions.Logging.ILogger{AzureDevOpsTeamMembersVelocity.Areas.Identity.Pages.Account.RegisterModel}*<br> |
+| emailSender | *Microsoft.AspNetCore.Identity.UI.Services.IEmailSender*<br> |
+
+
+## InputModel
+
+Input model of the register page
+
+### ConfirmPassword
+
+The password confirmation
+
+### Email
+
+The email of the user, also uses for the username.
+
+### Password
+
+The password of the user
+
+
+## ResetPasswordConfirmationModel
+
+Reset password confirmation page model.
+
+### OnGet
+
+Append when resetting password confirmation model page is GET.
+
+
+## AllowAnonymousAuthorizationHandler
+
+Handler use when no authentification is configured
+
+### HandleAsync(Microsoft.AspNetCore.Authorization.AuthorizationHandlerContext)
+
+
+## AllowAnonymousStateProvider
+
+When no authentification method is configured, this authorization handler is used.
+
+
+## AzureADController
+
+Controller used to manage redirection with Microsoft to login and logout users.
+
+### Login(returnUrl)
+
+Login method to handle Microsoft authentication
+
+| Name | Description |
+| ---- | ----------- |
+| returnUrl | *System.String*<br>The returnUrl use after the Microsoft authentication is completed |
+
+
+## IdentityContext
+
+The dbContext class is used when the environment variable USE_IDENTITY is set to true. This class has been auto-generated by a scaffolding tool.
+
+### Constructor(options)
+
+Constructor used to instantiate an IdentityContext
+
+| Name | Description |
+| ---- | ----------- |
+| options | *Microsoft.EntityFrameworkCore.DbContextOptions{AzureDevOpsTeamMembersVelocity.Data.IdentityContext}*<br> |
+
+
+## AddAuthentificationExtension
+
+A class that handles the authorization configuration of the app. There or 4 possible modes of authentication. 1. No auth; if there is nothing configure about the authorization, then the app will work without any auth. 2. CookieAuth, if there is a COOKIEAUTH_USER defined. Then this user will have to log in to use the app. You can set a password with the COOKIE_PASSWORD environment variable. 3. Identity, if the environment variable USE_IDENTITY is set to true, Microsoft.Identity will be used with the SQLite database. 4. Microsoft account, if the environment variable MicrosoftId is initialized, then Microsoft account will be used. MicrosoftId represents the ClientId, and MicrosoftSecret is the secret create in the AzureAD client credentials section.
+
+#### Remarks
+
+You can use only one authentication method at a time. Otherwise, the application will throw an InvalidProgramException.
+
+### AddTeamMemberVelocityAutorisation(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)
+
+*System.InvalidProgramException:* 
 
 
 ## DictionaireExtension
@@ -166,13 +539,29 @@ MemberVelocity is the model used to display stat about the velocity of a member.
 
 The capacity saved. Normally based on the response of the Capacity REST API.
 
-### CompareTo(AzureDevOpsTeamMembersVelocity.Model.MemberVelocity)
-
-Comparer MemberVelocity by HoursOfWorkDone
-
 ### DisplayName
 
 The name of the member
+
+### Equals(obj)
+
+Compare two objects; if it is of type MemberVelocity, the comparer will use only the DisplayName. Otherwise, it is the object.Equals(this, obj) that is going to be called
+
+| Name | Description |
+| ---- | ----------- |
+| obj | *System.Object*<br> |
+
+#### Returns
+
+
+
+### GetHashCode
+
+Get the hashcode of the member velocity object.
+
+#### Returns
+
+
 
 ### HoursOfWorkDone
 
@@ -181,6 +570,14 @@ The hours of work done. Normally calculated from the History according to the me
 ### RealCapacity
 
 Estimated calculation of the real capacity of a member.
+
+### ToString
+
+Return the name of the member velocity instance.
+
+#### Returns
+
+
 
 ### Updates
 
@@ -456,6 +853,72 @@ Get the body content of a response according to a fullUrl
 The response body Deserialized as T
 
 
+## IDevOpsProxy
+
+The interface of to represent an Azure DevOps Proxy
+
+### GetAsync(fullUrl)
+
+Get the body of a request as a string.
+
+| Name | Description |
+| ---- | ----------- |
+| fullUrl | *System.String*<br>The full URL of the DevOps resource |
+
+#### Returns
+
+The body as a string
+
+### GetAsync\`\`1(fullUrl)
+
+Get and deserialize a resource.
+
+#### Type Parameters
+
+- T - Type of the resource
+
+| Name | Description |
+| ---- | ----------- |
+| fullUrl | *System.String*<br>The full URL of the DevOps resource |
+
+#### Returns
+
+An instance of the response deserialize
+
+
+## AuthUrlPagesProvider
+
+Provider allows to get information about the authentication method used in the app and get basic URL to handle authentication scenario.
+
+### Constructor(schema)
+
+Constructor with the authentication schema used.
+
+| Name | Description |
+| ---- | ----------- |
+| schema | *System.String*<br>Cookies, Identity.Application, AzureAD, or string.Empty |
+
+### AuthenticationEnabled
+
+Indicate if the authentication is enabled in the app
+
+### IsIdentity
+
+Indicate if the schema is Identity.Application
+
+### LoginPage
+
+Return the URL of the login page
+
+### LogoutPage
+
+Return the URL to the POST method to log out
+
+### Schema
+
+The schema that is used by the application
+
+
 ## DevOpsService
 
 Classed used to call and deserialize resource from the Azure DevOps REST API
@@ -466,7 +929,7 @@ Constructor with dependencies
 
 | Name | Description |
 | ---- | ----------- |
-| proxy | *AzureDevOpsTeamMembersVelocity.Proxy.DevOpsProxy*<br>The proxy used to call the REST API |
+| proxy | *AzureDevOpsTeamMembersVelocity.Proxy.IDevOpsProxy*<br>The proxy used to call the REST API |
 
 ### Capacities(capacityUrl)
 
@@ -487,6 +950,10 @@ The list of capacities
 ### Projects(organization)
 
 Get the list of projects of an organization.
+
+#### Remarks
+
+See Microsoft doc : https://docs.microsoft.com/en-us/rest/api/azure/devops/core/projects/list?view=azure-devops-rest-6.0
 
 | Name | Description |
 | ---- | ----------- |
@@ -647,7 +1114,19 @@ Asynchronously enumerate each member's velocity. Previously return member also u
 
 The startup class uses to build the application.
 
-### Configure(Microsoft.AspNetCore.Builder.IApplicationBuilder,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)
+### Constructor(configuration)
+
+The constructor of the startup class with the configuration object in the parameter
+
+| Name | Description |
+| ---- | ----------- |
+| configuration | *Microsoft.Extensions.Configuration.IConfiguration*<br> |
+
+### Configuration
+
+Configuration of the app. Use when the AzureAD authentication method is used.
+
+### Configure(Microsoft.AspNetCore.Builder.IApplicationBuilder,Microsoft.AspNetCore.Hosting.IWebHostEnvironment,System.IServiceProvider)
 
 This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
 
